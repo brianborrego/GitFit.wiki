@@ -1,2 +1,2 @@
 ## Resources 
-* [Resources](https://github.com/thewatt-7/weather-app/wiki)
+* [Resources](https://github.com/brjqn/SWE-Project-1/wiki/Resources)
