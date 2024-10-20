@@ -6,4 +6,4 @@
 
 ## Accessing Development Environment   
 * [Initial Setup](https://github.com/brjqn/SWE-Project-1/wiki/Initial-Setup)
-* [Running Dev Environment](https://github.com/brjqn/SWE-Project-1/wiki/Initial-Setup)
+* [Running Dev Environment](https://github.com/brjqn/SWE-Project-1/wiki/Running-Dev-Environment)
