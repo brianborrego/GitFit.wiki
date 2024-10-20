@@ -5,4 +5,4 @@
 * [About MERN](https://github.com/brjqn/SWE-Project-1/wiki/About-MERN)
 
 ## Accessing Development Environment   
-* [Initial Setup](https://github.com/brjqn/SWE-Project-1/wiki/About-MERN)
+* [Initial Setup](https://github.com/brjqn/SWE-Project-1/wiki/Initial-Setup)
