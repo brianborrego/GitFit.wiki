@@ -14,7 +14,7 @@ npm start
 server is running
 ```
 ## Starting Client 
-1. Navigate to `frontend` directory in terminal 
+1. Navigate to `frontend` directory in another terminal window
 2. Use the following command 
 ```
 npm run dev 
