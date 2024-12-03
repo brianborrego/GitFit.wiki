@@ -7,6 +7,7 @@ npm i vite
 ```
 npm i nodemon
 ```
+In the frontend directory install the following.
 ```
 npm install chart.js react-chartjs-2
 ```
