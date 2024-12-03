@@ -7,3 +7,6 @@ npm i vite
 ```
 npm i nodemon
 ```
+```
+npm install chart.js react-chartjs-2
+```
